@@ -11,7 +11,9 @@ type User = z.infer<typeof userSchema>
 const users: User[] = [
   { name: 'Alice', age: 30 },
   { name: 'Bob', age: 25 },
-]
+].map((user) => userSchema.parse(user))
 
 const sorted = _.sortBy(users, 'age')
 console.log(sorted)
+// this is a valid comment
+// another valid comment to test hooks
