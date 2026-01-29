@@ -1,0 +1,19 @@
+{
+  "name": "sandbox-playground",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "lint:files": "eslint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "eslint": "^9.0.0",
+    "@eslint/js": "^9.0.0",
+    "typescript-eslint": "^8.0.0"
+  }
+}
