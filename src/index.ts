@@ -1,3 +1,4 @@
+// removeme
 import { z } from 'zod'
 import _ from 'lodash'
 
@@ -17,3 +18,4 @@ const sorted = _.sortBy(users, 'age')
 console.log(sorted)
 // this is a valid comment
 // another valid comment to test hooks
+const badType: string = 42;

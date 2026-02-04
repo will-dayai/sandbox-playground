@@ -30,4 +30,6 @@ if [ -n "$CLAUDE_ENV_FILE" ]; then
   comm -13 <(echo "$ENV_BEFORE") <(echo "$ENV_AFTER") >> "$CLAUDE_ENV_FILE"
 fi
 
+source ~/.bashrc
+
 exit 0
